@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>AbuseIPDB</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header>
+            <h2>AbuseIPDB Lookup</h2>
+            <button id="settingsBtn" title="Settings">⚙️</button>
+        </header>
+
+        <!-- Onboarding View -->
+        <div id="onboarding" class="view hidden">
+            <p>Enter your API key to begin:</p>
+            <input id="apiKeyInput" placeholder="API Key" type="password" />
+            <button id="saveApiKey">Save API Key</button>
+            <div id="quotaInfo"></div>
+        </div>
+
+        <!-- Main Lookup View -->
+        <div id="main" class="view hidden">
+            <div id="usage"></div>
+            <input id="ipInput" placeholder="Enter IP address..." type="text" />
+            <button id="checkBtn">Check</button>
+            <div id="result"></div>
+
+            <!-- New: Recent lookups -->
+            <div id="history">
+                <h4>Recent Lookups</h4>
+                <ul id="historyList"></ul>
+            </div>
+        </div>
+
+        <!-- Settings View -->
+        <div id="settingsView" class="view hidden">
+            <h3>Settings</h3>
+            <button id="resetKeyBtn">Reset API Key</button>
+            <button id="clearHistoryBtn">Clear Lookup History</button>
+            <button id="backBtn">← Back</button>
+        </div>
+
+        <script src="popup.js"></script>
+    </body>
+</html>
