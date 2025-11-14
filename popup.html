@@ -22,8 +22,25 @@
         <!-- Main Lookup View -->
         <div id="main" class="view hidden">
             <div id="usage"></div>
-            <input id="ipInput" placeholder="Enter IP address..." type="text" />
-            <button id="checkBtn">Check</button>
+            
+            <!-- Check Type Tabs -->
+            <div class="tabs">
+                <button id="ipTab" class="tab active">Single IP</button>
+                <button id="blockTab" class="tab">CIDR Block</button>
+            </div>
+            
+            <!-- Single IP Check -->
+            <div id="ipCheckView">
+                <input id="ipInput" placeholder="Enter IP address..." type="text" />
+                <button id="checkBtn">Check IP</button>
+            </div>
+            
+            <!-- Block Check -->
+            <div id="blockCheckView" class="hidden">
+                <input id="blockInput" placeholder="Enter CIDR (e.g., 192.168.0.0/24)..." type="text" />
+                <button id="checkBlockBtn">Check Block</button>
+            </div>
+            
             <div id="result"></div>
 
             <!-- New: Recent lookups -->
@@ -36,6 +53,15 @@
         <!-- Settings View -->
         <div id="settingsView" class="view hidden">
             <h3>Settings</h3>
+            
+            <div class="setting-group">
+                <label>Output Format:</label>
+                <select id="formatSelect">
+                    <option value="text">Text (Human Readable)</option>
+                    <option value="json">JSON</option>
+                </select>
+            </div>
+            
             <button id="resetKeyBtn">Reset API Key</button>
             <button id="clearHistoryBtn">Clear Lookup History</button>
             <button id="backBtn">← Back</button>
