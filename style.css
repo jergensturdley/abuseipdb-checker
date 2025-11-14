@@ -205,6 +205,67 @@ button:active {
     margin: 6px 0;
 }
 
+.setting-group {
+    margin: 12px 0;
+    text-align: left;
+}
+
+.setting-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.setting-group select {
+    width: 100%;
+    padding: 8px;
+    background: var(--bg);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    outline: none;
+    cursor: pointer;
+}
+
+.setting-group select:focus {
+    border-color: var(--accent);
+}
+
+/* ----- Tabs ----- */
+.tabs {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 12px;
+}
+
+.tab {
+    flex: 1;
+    padding: 6px;
+    background: var(--bg-alt);
+    color: var(--text-muted);
+    border: 1px solid var(--border);
+    cursor: pointer;
+    border-radius: 6px;
+    font-size: 13px;
+    transition: all 0.2s;
+}
+
+.tab:hover {
+    background: #1b1e27;
+    color: var(--text);
+}
+
+.tab.active {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+}
+
+.tab.active:hover {
+    background: var(--accent-hover);
+}
+
 /* ----- Utility ----- */
 .hidden {
     display: none;
